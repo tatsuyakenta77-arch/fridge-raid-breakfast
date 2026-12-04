@@ -26,7 +26,7 @@ Steps:
 1. Boil the kettle. Stir the yogurt with the garlic and a pinch of salt.
 2. Melt the butter in a pan, stir in the chilli flakes, and spoon half aside.
 3. Toast the bread in the pan until golden on both sides, then set aside.
-4. Pour a mug of boiling water into the pan, simmer, swirl, and poach the eggs for 3 minutes.
+4. Pour two mugs of boiling water into the pan, simmer, swirl, and poach the eggs for 3 minutes.
 5. Lift the eggs out with a spoon, then wilt the spinach in the hot water for 30 seconds and drain.
 6. Top the toast with yogurt, spinach, and eggs, then drizzle with the chilli butter."""
 
